@@ -21,3 +21,13 @@ Tutorials:
 
 Tutorials:
 - https://cyberbotics.com/doc/guide/tutorials (tutorials 1-8, tutorial 9 is not relevant)
+
+## OpenCV (4.5.4-dev)
+> OpenCV (Open Source Computer Vision Library) is a library of programming functions mainly aimed at real-time computer vision.
+
+Installation:
+- Copy only "Build with opencv_contrib" script into terminal: https://docs.opencv.org/4.x/d7/d9f/tutorial_linux_install.html
+
+Tutorials:
+- https://docs.opencv.org/4.x/index.html
+- https://docs.opencv.org/4.x/d5/dae/tutorial_aruco_detection.html
