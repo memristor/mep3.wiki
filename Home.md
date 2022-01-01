@@ -1,10 +1,10 @@
 # Quick Installation
 ```bash
-curl https://raw.githubusercontent.com/memristor/mep3/feature-automatic-installation/install.bash | bash -s -- [pc|rpi]
+curl https://raw.githubusercontent.com/memristor/mep3/main/install.bash | bash -s -- [pc|rpi]
 ```
 For example:
 ```bash
-curl https://raw.githubusercontent.com/memristor/mep3/feature-automatic-installation/install.bash | bash -s -- pc
+curl https://raw.githubusercontent.com/memristor/mep3/main/install.bash | bash -s -- pc
 ```
 
 # System Design / Abstraction Levels
