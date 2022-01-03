@@ -15,6 +15,7 @@ Tutorials:
 
 Tutorials:
 - https://docs.ros.org/en/foxy/Tutorials.html (only Beginner)
+- https://docs.ros.org/en/foxy/Tutorials/Simulators/Webots/Setting-up-a-Robot-Simulation-Webots.html
 
 ## Webots (R2021b)
 > Webots is an open-source and multi-platform desktop application used to simulate robots.
