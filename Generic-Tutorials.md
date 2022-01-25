@@ -10,14 +10,14 @@ Tutorials:
 Tutorials:
 - https://rogerdudler.github.io/git-guide/
 
-## ROS (ROS 2 Foxy)
+## ROS (ROS 2 Galactic)
 > The Robot Operating System (ROS) is a set of software libraries and tools for building robot applications.
 
 Tutorials:
-- https://docs.ros.org/en/foxy/Tutorials.html (only Beginner)
-- https://docs.ros.org/en/foxy/Tutorials/Simulators/Webots/Setting-up-a-Robot-Simulation-Webots.html
+- https://docs.ros.org/en/galactic/Tutorials.html (only Beginner)
+- https://docs.ros.org/en/galactic/Tutorials/Simulators/Webots/Setting-up-a-Robot-Simulation-Webots.html
 
-## Webots (R2021b)
+## Webots (R2022a)
 > Webots is an open-source and multi-platform desktop application used to simulate robots.
 
 Tutorials:
@@ -27,7 +27,7 @@ Tutorials:
 > OpenCV (Open Source Computer Vision Library) is a library of programming functions mainly aimed at real-time computer vision.
 
 Installation:
-- Copy only "Build with opencv_contrib" script into terminal: https://docs.opencv.org/4.x/d7/d9f/tutorial_linux_install.html
+- Copy only "Build with opencv_contrib" script into the terminal: https://docs.opencv.org/4.x/d7/d9f/tutorial_linux_install.html
 
 Tutorials:
 - https://docs.opencv.org/4.x/index.html
