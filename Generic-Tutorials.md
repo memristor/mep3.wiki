@@ -35,6 +35,7 @@ Tutorials:
 > Webots is an open-source and multi-platform desktop application used to simulate robots.
 
 Tutorials:
+- https://cyberbotics.com/doc/guide/installation-procedure#installing-the-debian-package-with-the-advanced-packaging-tool-apt
 - https://cyberbotics.com/doc/guide/tutorial-1-your-first-simulation-in-webots
 - https://cyberbotics.com/doc/guide/tutorial-2-modification-of-the-environment
 - https://cyberbotics.com/doc/guide/tutorial-3-appearance
