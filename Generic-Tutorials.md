@@ -45,6 +45,12 @@ Tutorials:
 - https://cyberbotics.com/doc/guide/tutorial-8-the-supervisor
 - https://cyberbotics.com/doc/guide/going-further
 
+## Behavior Trees
+> A behavior tree is a mathematical model of plan execution used in computer science, robotics, control systems and video games.
+
+Tutorials:
+- https://www.behaviortree.dev/bt_basics/
+
 ## OpenCV (4.5.4-dev)
 > OpenCV (Open Source Computer Vision Library) is a library of programming functions mainly aimed at real-time computer vision.
 
