@@ -22,11 +22,11 @@ Tutorials:
 - https://docs.ros.org/en/galactic/Tutorials/Understanding-ROS2-Actions.html
 - https://docs.ros.org/en/galactic/Tutorials/Launch/CLI-Intro.html
 - https://docs.ros.org/en/galactic/Tutorials/Workspace/Creating-A-Workspace.html
-- https://docs.ros.org/en/galactic/Tutorials/Creating-Your-First-ROS2-Package.html
-- [C++] https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html
-- [Python] https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html
-- [C++] https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Cpp-Service-And-Client.html
-- [Python] https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Py-Service-And-Client.html
+- https://docs.ros.org/en/galactic/Tutorials/Creating-Your-First-ROS2-Package.html 
+- https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html (C++ only)
+- https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html (Python only)
+- https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Cpp-Service-And-Client.html (C++ only) 
+- https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Py-Service-And-Client.html (Python only)
 - https://docs.ros.org/en/galactic/Tutorials/Custom-ROS2-Interfaces.html
 - https://docs.ros.org/en/galactic/Tutorials/Single-Package-Define-And-Use-Interface.html
 - https://docs.ros.org/en/galactic/Tutorials/Simulators/Webots/Setting-up-a-Robot-Simulation-Webots.html
