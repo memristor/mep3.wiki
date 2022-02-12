@@ -35,7 +35,15 @@ Tutorials:
 > Webots is an open-source and multi-platform desktop application used to simulate robots.
 
 Tutorials:
-- https://cyberbotics.com/doc/guide/tutorials (tutorials 1-8, tutorial 9 is not relevant)
+- https://cyberbotics.com/doc/guide/tutorial-1-your-first-simulation-in-webots
+- https://cyberbotics.com/doc/guide/tutorial-2-modification-of-the-environment
+- https://cyberbotics.com/doc/guide/tutorial-3-appearance
+- https://cyberbotics.com/doc/guide/tutorial-4-more-about-controllers
+- https://cyberbotics.com/doc/guide/tutorial-5-compound-solid-and-physics-attributes
+- https://cyberbotics.com/doc/guide/tutorial-6-4-wheels-robot
+- https://cyberbotics.com/doc/guide/tutorial-7-your-first-proto
+- https://cyberbotics.com/doc/guide/tutorial-8-the-supervisor
+- https://cyberbotics.com/doc/guide/going-further
 
 ## OpenCV (4.5.4-dev)
 > OpenCV (Open Source Computer Vision Library) is a library of programming functions mainly aimed at real-time computer vision.
