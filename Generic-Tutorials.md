@@ -56,7 +56,8 @@ Tutorials:
 > OpenCV (Open Source Computer Vision Library) is a library of programming functions mainly aimed at real-time computer vision.
 
 Installation:
-- Copy only "Build with opencv_contrib" script into the terminal: https://docs.opencv.org/4.x/d7/d9f/tutorial_linux_install.html
+- First try: https://docs.opencv.org/4.x/d2/de6/tutorial_py_setup_in_ubuntu.html
+- Otherwise, copy only "Build with opencv_contrib" script into the terminal: https://docs.opencv.org/4.x/d7/d9f/tutorial_linux_install.html
 
 Tutorials:
 - https://docs.opencv.org/4.x/index.html
