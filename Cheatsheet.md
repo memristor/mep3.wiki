@@ -10,7 +10,7 @@ Or, if you are testing a strategy with servos only then you don't need the navig
 
 ### Strategy
 
-If you want to change the strategy only then mounting the strategy folder is probably the easiest approach:
+Mounting the strategy folder is probably the easiest approach to change a strategy:
 ```bash
 nautilus sftp://ubuntu@mbig.local/home/ubuntu/ros2_ws/src/mep3/mep3_behavior_tree/assets/strategies
 ```
