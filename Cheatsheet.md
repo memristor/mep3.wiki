@@ -8,6 +8,15 @@ While testing there is no need to run the whole ROS stack, it is safer and faste
 For example, if you are testing the motion then you can turn off the behavior tree (`bt:=false`).
 Or, if you are testing a strategy with servos only then you don't need the navigation (`nav:=false regulator:=false`).
 
+### Strategy
+
+If you want to change the strategy only then mounting the strategy folder is probably the easiest approach:
+```bash
+nautilus sftp://ubuntu@mbig.local/home/ubuntu/ros2_ws/src/mep3/mep3_behavior_tree/assets/strategies
+```
+The command should open Nautilus (a file explorer) with all available strategies.
+To execute the strategy run the `robot_launch.py` file (the command in the previous section).
+
 ## Linux
 
 ### Change Hostname
