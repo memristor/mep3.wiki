@@ -28,4 +28,4 @@ sudo netplan apply
 ```
 
 ### Authentification
-Append the content of the `~/.ssh/id_rsa.pub` file (host) to the `~/.ssh/authorized_keys` file (Raspberry Pi)
+You don't need a password to login into a Raspberry Pi, you can use a public-private key pair. Append the content of the `~/.ssh/id_rsa.pub` file (host) to the `~/.ssh/authorized_keys` file (Raspberry Pi).
