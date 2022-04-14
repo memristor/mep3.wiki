@@ -15,7 +15,7 @@ Mounting the strategy folder is probably the easiest approach to change a strate
 nautilus sftp://ubuntu@mbig.local/home/ubuntu/ros2_ws/src/mep3/mep3_behavior_tree/assets/strategies
 ```
 The command should open Nautilus (a file explorer) with all available strategies.
-To execute the strategy run the `robot_launch.py` file (the command in the previous section).
+To execute the strategy run the `robot_launch.py` file (`ros2 launch mep3_bringup robot_launch.py strategy:=first_strategy ...`).
 
 ## Linux
 
