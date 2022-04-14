@@ -19,9 +19,14 @@ To execute the strategy run the `robot_launch.py` file (the command in the previ
 
 ## Linux
 
+### SSH with Hostname
+```bash
+sudo apt install avahi-discover
+```
+
 ### Change Hostname
 ```bash
-hostnamectl set-hostname $NEW_HOSTNAME
+sudo hostnamectl set-hostname $NEW_HOSTNAME
 hostnamectl
 ```
 
