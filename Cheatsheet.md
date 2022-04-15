@@ -17,8 +17,8 @@ nautilus sftp://ubuntu@mbig.local/home/ubuntu/ros2_ws/src/mep3/mep3_behavior_tre
 The command should open Nautilus (a file explorer) with all available strategies.
 To execute the strategy run the `robot_launch.py` file (`ros2 launch mep3_bringup robot_launch.py strategy:=first_strategy ...`).
 
-#### Run Strategy Executor Independently
-Given that the strategy executor is an independent node and ROS 2 allows nodes to interact anywhere on a network we can start the strategy executor independently:
+#### Run the Strategy Executor Standalone
+Given that the strategy executor is a standalone node and ROS 2 allows nodes to interact anywhere on a network we can start the strategy executor independently:
 ```bash
 ros2 run mep3_behavior_tree mep3_behavior_tree first_strategy --ros-args -r __ns:=/big
 ```
