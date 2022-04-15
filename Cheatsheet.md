@@ -23,7 +23,7 @@ Given that the strategy executor is a standalone node and ROS 2 allows nodes to 
 ros2 run mep3_behavior_tree mep3_behavior_tree first_strategy --ros-args -r __ns:=/big
 ```
 This should significantly speed up the development process, especially considering that you can start the strategy outside of Raspberry Pi, for example on your PC.
-Note that you have to start the rest of the system on the Raspberry Pi:
+Note that you have to start the rest of the system without the strategy executor on the Raspberry Pi:
 ```
 ros2 launch mep3_bringup robot_launch.py bt:=false ...
 ```
