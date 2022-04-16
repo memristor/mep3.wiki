@@ -1,6 +1,11 @@
 ## ROS
 
 ### Stack
+Make sure you are connected to Raspberry Pi over SSH:
+```bash
+ssh ubuntu@mbig.local
+```
+
 ```bash
 ros2 launch mep3_bringup robot_launch.py color:=purple namespace:=big bt:=false nav:=false regulator:=false strategy:=first_strategy
 ```
