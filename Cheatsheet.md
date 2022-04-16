@@ -1,12 +1,10 @@
 ## ROS
 
 ### Stack
-Make sure you are connected to Raspberry Pi over SSH:
 ```bash
 ssh ubuntu@mbig.local
-```
+source ~/ros2_ws/install/local_setup.bash
 
-```bash
 ros2 launch mep3_bringup robot_launch.py color:=purple namespace:=big bt:=false nav:=false regulator:=false strategy:=first_strategy
 ```
 While testing there is no need to run the whole ROS stack, it is safer and faster.
