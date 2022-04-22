@@ -6,7 +6,7 @@
     dtparam=spi=on
     dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=25
     ```
-2. the following in to `/boot/firmware/syscfg.txt` file:
+2. add the following to the `/boot/firmware/syscfg.txt` file:
     ```config
     dtparam=spi=on
     ```
