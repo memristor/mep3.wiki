@@ -9,5 +9,5 @@ It will be a key tool for team members to build robot behaviors.
 The interface should interact with our ROS application through a [WebSocket library](https://github.com/RobotWebTools/roslibjs).
 The interface should be built in React.js or a similar framework.
 
-- relevant issues: [#195](https://github.com/memristor/mep3/issues/195)
+- relevant issues: [#195](https://github.com/memristor/mep3/issues/195), [#110](https://github.com/memristor/mep3/issues/110)
 - keywords: web, websocket, react, javascript, python, rete, xtermjs
