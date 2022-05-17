@@ -63,3 +63,43 @@ sudo netplan apply
 
 ### Authentification
 You don't need a password to login into a Raspberry Pi, you can use a public-private key pair. Append the content of the `~/.ssh/id_rsa.pub` file (host) to the `~/.ssh/authorized_keys` file (Raspberry Pi).
+
+## Tmux
+
+### Session management
+
+**Run a new tmux session**
+```sh
+tmux
+```
+
+**Attach to latest session**
+```sh
+tmux attach
+```
+To detach from active session press `Ctrl + B`, write `:detach` and press Return key.
+
+**Attach to session named `0`**
+Name is displayed on the left of the bottom green bar in brackets.
+```sh
+tmux attach-session -t 0
+```
+
+**List all running sessions**
+```sh
+tmux list-sessions
+```
+
+### Logging
+
+**Save last 10000 lines inside an active session**
+
+Press `Ctrl + B` and write `:capture-pane -S -10000` followed by a Return key.
+After that, press `Ctrl + B` again and write `:save-buffer ~/tmux_session_log.out` and press Return key.
+
+To save all of the lines in the session, replace `-10000` with `-`.
+
+**Save last 10000 lines of an active tmux session named `0`**
+```sh
+tmux capture-pane -t 1 -pS -10000 > ~/tmux_session_log.out
+```
