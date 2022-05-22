@@ -4,10 +4,17 @@ Every year we have to define complex robot behaviors.
 Given that robots are equipped with many degrees of freedom (for example 15+ DoF per robot in 2022) and there are dozens of subtasks it is very time demanding to define all key points.
 
 As a part of this project, you will create a web user interface that displays the robot's state, allows joints to be manually controlled, starts robot application, and modifies robot behavior.
-It will be a key tool for team members to build robot behaviors.
+It will be a crucial tool for team members to build robot behaviors.
 
 The interface should interact with our ROS application through a [WebSocket library](https://github.com/RobotWebTools/roslibjs).
 The interface should be built in React.js or a similar framework.
 
 - relevant issues: [#195](https://github.com/memristor/mep3/issues/195), [#110](https://github.com/memristor/mep3/issues/110)
 - keywords: web, websocket, react, javascript, python, rete, xtermjs
+
+## Improve System Design
+
+We learned a lot from our current system and we have many ideas on how to improve it.
+
+- relevant issues: [#218](https://github.com/memristor/mep3/issues/218)
+- keywords: system design, c++, ros
