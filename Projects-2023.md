@@ -18,3 +18,12 @@ We learned a lot from our current system and we have many ideas on how to improv
 
 - relevant issues: [#218](https://github.com/memristor/mep3/issues/218)
 - keywords: system design, c++, ros
+
+## ArUco Localization
+
+ArUco markers are placed on robots and all over the terrain. We can use them for robot localization.
+
+The ArUco localization data should be combined with odometry to estimate pose using Kalman Filter (for the `map -> odom` transform).
+
+- relevant issues: [#32](https://github.com/memristor/mep3/pull/32)
+- keywords: photogrametry, kalamn filter, computer vision, pose estimation
