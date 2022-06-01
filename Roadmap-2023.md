@@ -14,7 +14,10 @@ The interface should be built in React.js or a similar framework.
 
 ## Improve System Design
 
-We learned a lot from our current system and we have many ideas on how to improve it.
+We learned a lot from our current system and we have many ideas on how to improve it. Some general objectives are:
+- improve the startup speed,
+- simplify usage of `<Navigate />` `<PreciseNavigate />`, and
+- rely more on `ros2_control`.
 
 - relevant issues: [#218](https://github.com/memristor/mep3/issues/218), [#69](https://github.com/memristor/mep3/issues/69), [#223](https://github.com/memristor/mep3/issues/223)
 - keywords: system design, c++, ros
