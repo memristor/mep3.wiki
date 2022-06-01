@@ -3,7 +3,7 @@
 Every year we have to define complex robot behaviors.
 Given that robots are equipped with many degrees of freedom (for example 15+ DoF per robot in 2022) and there are dozens of subtasks it is very time demanding to define all key points.
 
-As a part of this project, you will create a web user interface that displays the robot's state, allows joints to be manually controlled, starts robot application, and modifies robot behavior.
+As a part of this project, you will create a web user interface that displays the robot's state, allows joints to be manually controlled, starts the ROS application, and modifies the robot's behavior.
 It will be a crucial tool for team members to build robot behaviors.
 
 The interface should interact with our ROS application through a [WebSocket library](https://github.com/RobotWebTools/roslibjs).
