@@ -28,7 +28,7 @@ The ArUco localization data should be combined with odometry to estimate pose us
 - relevant issues: [#32](https://github.com/memristor/mep3/pull/32)
 - keywords: photogrametry, kalamn filter, computer vision, pose estimation
 
-## Testing
+## Tests
 
 The code style testing has to be fixed and we have to introduce at least system tests. The system tests should run the simulation in the CI, move the robot around, and verify whether the robot behaves as desired. In addition, if time permits, we should add unit tests as well.
 
