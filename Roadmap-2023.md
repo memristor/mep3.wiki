@@ -25,7 +25,7 @@ ArUco markers are placed on robots and all over the terrain. We can use them for
 
 The ArUco localization data should be combined with odometry to estimate pose using Kalman Filter (for the `map -> odom` transform).
 
-- relevant issues: [#32](https://github.com/memristor/mep3/pull/32)
+- relevant issues: [#32](https://github.com/memristor/mep3/pull/32), [#46](https://github.com/memristor/mep3/pull/46)
 - keywords: photogrametry, kalamn filter, computer vision, pose estimation
 
 ## Tests
