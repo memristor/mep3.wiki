@@ -16,7 +16,7 @@ The interface should be built in React.js or a similar framework.
 
 We learned a lot from our current system and we have many ideas on how to improve it.
 
-- relevant issues: [#218](https://github.com/memristor/mep3/issues/218), [#69](https://github.com/memristor/mep3/issues/69)
+- relevant issues: [#218](https://github.com/memristor/mep3/issues/218), [#69](https://github.com/memristor/mep3/issues/69), [#223](https://github.com/memristor/mep3/issues/223)
 - keywords: system design, c++, ros
 
 ## ArUco Localization
