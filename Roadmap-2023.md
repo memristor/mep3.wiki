@@ -39,3 +39,7 @@ The code style testing has to be fixed and we have to introduce at least system 
 
 - relevant issues: [#25](https://github.com/memristor/mep3/pull/25)
 - keywords: testing
+
+## Electronics
+
+As part of the design improvements, we should collaborate on the new version of PCBs. For example, Dynamixel driver board.
