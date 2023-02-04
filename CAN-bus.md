@@ -1,16 +1,12 @@
 ## Kernel Module Configuration
 
-1. Add the following configuration to the `/boot/firmware/usercfg.txt` file:
+1. Add the following configuration to the `/boot/firmware/config.txt` file:
     ```bash
     # CAN bus
     dtparam=spi=on
     dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=25
     ```
-2. add the following to the `/boot/firmware/syscfg.txt` file:
-    ```config
-    dtparam=spi=on
-    ```
-3. and restart the Raspberry Pi to apply the configuration.
+2. and restart the Raspberry Pi to apply the configuration.
 
 ## Getting the `can0` Interface
 
