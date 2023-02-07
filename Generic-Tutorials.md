@@ -1,4 +1,4 @@
-## Linux (Ubuntu 20.04 LTS)
+## Linux (Ubuntu 22.04 LTS)
 > Ubuntu is the modern, open-source operating system on Linux for the enterprise server, desktop, cloud, and IoT.
 
 Tutorials:
@@ -10,28 +10,28 @@ Tutorials:
 Tutorials:
 - https://rogerdudler.github.io/git-guide/
 
-## ROS (ROS 2 Galactic)
+## ROS (ROS 2 Humble)
 > The Robot Operating System (ROS) is a set of software libraries and tools for building robot applications.
 
 Tutorials:
-- https://docs.ros.org/en/galactic/Installation/Ubuntu-Install-Debians.html
-- https://docs.ros.org/en/galactic/Tutorials/Understanding-ROS2-Nodes.html
-- https://docs.ros.org/en/galactic/Tutorials/Topics/Understanding-ROS2-Topics.html
-- https://docs.ros.org/en/galactic/Tutorials/Services/Understanding-ROS2-Services.html
-- https://docs.ros.org/en/galactic/Tutorials/Parameters/Understanding-ROS2-Parameters.html
-- https://docs.ros.org/en/galactic/Tutorials/Understanding-ROS2-Actions.html
-- https://docs.ros.org/en/galactic/Tutorials/Launch/CLI-Intro.html
-- https://docs.ros.org/en/galactic/Tutorials/Workspace/Creating-A-Workspace.html
-- https://docs.ros.org/en/galactic/Tutorials/Creating-Your-First-ROS2-Package.html 
-- https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html (C++ only)
-- https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html (Python only)
-- https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Cpp-Service-And-Client.html (C++ only) 
-- https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Py-Service-And-Client.html (Python only)
-- https://docs.ros.org/en/galactic/Tutorials/Custom-ROS2-Interfaces.html
-- https://docs.ros.org/en/galactic/Tutorials/Single-Package-Define-And-Use-Interface.html
-- https://docs.ros.org/en/galactic/Tutorials/Simulators/Webots/Setting-up-a-Robot-Simulation-Webots.html
+- https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html
+- https://docs.ros.org/en/humble/Tutorials/Understanding-ROS2-Nodes.html
+- https://docs.ros.org/en/humble/Tutorials/Topics/Understanding-ROS2-Topics.html
+- https://docs.ros.org/en/humble/Tutorials/Services/Understanding-ROS2-Services.html
+- https://docs.ros.org/en/humble/Tutorials/Parameters/Understanding-ROS2-Parameters.html
+- https://docs.ros.org/en/humble/Tutorials/Understanding-ROS2-Actions.html
+- https://docs.ros.org/en/humble/Tutorials/Launch/CLI-Intro.html
+- https://docs.ros.org/en/humble/Tutorials/Workspace/Creating-A-Workspace.html
+- https://docs.ros.org/en/humble/Tutorials/Creating-Your-First-ROS2-Package.html 
+- https://docs.ros.org/en/humble/Tutorials/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html (C++ only)
+- https://docs.ros.org/en/humble/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html (Python only)
+- https://docs.ros.org/en/humble/Tutorials/Writing-A-Simple-Cpp-Service-And-Client.html (C++ only) 
+- https://docs.ros.org/en/humble/Tutorials/Writing-A-Simple-Py-Service-And-Client.html (Python only)
+- https://docs.ros.org/en/humble/Tutorials/Custom-ROS2-Interfaces.html
+- https://docs.ros.org/en/humble/Tutorials/Single-Package-Define-And-Use-Interface.html
+- https://docs.ros.org/en/humble/Tutorials/Simulators/Webots/Setting-up-a-Robot-Simulation-Webots.html
 
-## Webots (R2022a)
+## Webots (R2023a)
 > Webots is an open-source and multi-platform desktop application used to simulate robots.
 
 Tutorials:
@@ -52,12 +52,8 @@ Tutorials:
 Tutorials:
 - https://www.behaviortree.dev/bt_basics/
 
-## OpenCV (4.5.4-dev)
+## OpenCV (4.5.4)
 > OpenCV (Open Source Computer Vision Library) is a library of programming functions mainly aimed at real-time computer vision.
-
-Installation:
-- First try (Building OpenCV from source): https://docs.opencv.org/4.x/d2/de6/tutorial_py_setup_in_ubuntu.html
-- Otherwise, copy only "Build with opencv_contrib" script into the terminal: https://docs.opencv.org/4.x/d7/d9f/tutorial_linux_install.html
 
 Tutorials:
 - https://docs.opencv.org/4.x/index.html
