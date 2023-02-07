@@ -5,7 +5,7 @@
 ssh ubuntu@mbig.local
 source ~/ros2_ws/install/local_setup.bash
 
-ros2 launch mep3_bringup robot_launch.py color:=purple namespace:=big bt:=false nav:=false regulator:=false strategy:=first_strategy
+ros2 launch mep3_bringup robot_launch.py color:=blue namespace:=big bt:=false strategy:=demo
 ```
 While testing there is no need to run the whole ROS stack, it is safer and faster.
 For example, if you are testing the motion then you can turn off the behavior tree (`bt:=false`).
