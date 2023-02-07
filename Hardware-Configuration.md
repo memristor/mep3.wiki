@@ -3,7 +3,7 @@ Therefore, the most hardware configuration is placed in `.urdf` and `.yaml` file
 
 ## Hardware Interface
 
-The hardware interface defines primitives on how to interact with the hardware like joint position or GPIO output:
+Hardware interfaces define primitives on how to interact with the hardware like joint position or GPIO output:
 - The physical hardware interfaces are placed in [`mep3_hardware/resource`](https://github.com/memristor/mep3/tree/main/mep3_hardware/resource).
 The files are named as `[robot]_description.urdf`.
 - The simulated hardware interfaces are placed in [`mep3_simulation/resource`](https://github.com/memristor/mep3/tree/main/mep3_simulation/resource) and have the same naming convention.
