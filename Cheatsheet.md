@@ -7,28 +7,26 @@ source ~/ros2_ws/install/local_setup.bash
 
 ros2 launch mep3_bringup robot_launch.py color:=blue namespace:=big bt:=false strategy:=demo
 ```
-While testing there is no need to run the whole ROS stack, it is safer and faster.
 For example, if you are testing the motion then you can turn off the behavior tree (`bt:=false`).
-Or, if you are testing a strategy with servos only then you don't need the navigation (`nav:=false regulator:=false`).
 
 ### Strategy
 
 You can transfer a local strategy file to the Raspberry Pi:
 ```bash
-scp first_strategy.xml ubuntu@mbig.local/home/ubuntu/ros2_ws/src/mep3/mep3_behavior_tree/assets/strategies
+scp first_strategy.xml ubuntu@mbig.local/home/ubuntu/ros2_ws/src/mep3/mep3_behavior/strategies/big
 ```
 To execute the strategy run the `robot_launch.py` file (`ros2 launch mep3_bringup robot_launch.py strategy:=first_strategy ...`).
 
-> Alternatevely, you can mount the strategy folder:
+> Alternatively, you can mount the strategy folder:
 > ```bash
-> nautilus sftp://ubuntu@mbig.local/home/ubuntu/ros2_ws/src/mep3/mep3_behavior_tree/assets/strategies
+> nautilus sftp://ubuntu@mbig.local/home/ubuntu/ros2_ws/src/mep3/mep3_behavior_tree/strategies
 > ```
 > The command should open Nautilus (a file explorer) with all available strategies.
 
 #### Run the Strategy Executor Standalone
 Given that the strategy executor is a standalone node and the ROS' distributed nature (ROS 2 allows nodes to interact anywhere on a network) we can start the strategy executor independently:
 ```bash
-ros2 run mep3_behavior_tree mep3_behavior_tree first_strategy --ros-args -r __ns:=/big
+ros2 run mep3_behavior mep3_behavior --ros-args -r __ns:=/big -p strategy:=first_strategy
 ```
 This should significantly speed up the development process, especially considering that you can start the strategy outside of Raspberry Pi, for example on your PC.
 Note that you have to start the rest of the ROS stack without the strategy executor on the Raspberry Pi:
