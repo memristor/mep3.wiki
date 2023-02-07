@@ -14,5 +14,5 @@ Otherwise, there is a high risk they will not be compatible.
 ## Controllers
 
 Controllers utilize primitives from hardware interfaces to implement a control behavior like differential drive or joint position control.
-Both, physical and simulated robots, load the same controllers, from the same configuration files.
+Physical and simulated robots load the same controllers, from the same configuration files.
 The controller configurations are placed in [`mep3_hardware/resource`](https://github.com/memristor/mep3/tree/main/mep3_hardware/resource) and files are named as `[robot]_controllers.yaml`.
