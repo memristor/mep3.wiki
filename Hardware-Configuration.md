@@ -17,7 +17,7 @@ Controllers utilize primitives from hardware interfaces to implement a control b
 Physical and simulated robots load the same controllers, from the same configuration files.
 The controller configurations are placed in [`mep3_hardware/resource`](https://github.com/memristor/mep3/tree/main/mep3_hardware/resource) and files are named as `[robot]_controllers.yaml`.
 
-## Other Hardware Components
+## Non `ros2_control` Hardware Components
 
 Not all hardware components can be interfaced through `ros2_control`.
 Other hardware components such as LCD, LiDAR, and cinch should be configured in the [`hardware_launch.py`](https://github.com/memristor/mep3/blob/main/mep3_hardware/launch/hardware_launch.py) file.
