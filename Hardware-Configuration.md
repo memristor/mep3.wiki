@@ -17,7 +17,7 @@ Controllers utilize primitives from hardware interfaces to implement a control b
 Physical and simulated robots load the same controllers, from the same configuration files.
 The controller configurations are placed in [`mep3_hardware/resource`](https://github.com/memristor/mep3/tree/main/mep3_hardware/resource) and files are named as `[robot]_controllers.yaml`.
 
-## Supporting for New Hardware
+## Supporting New Hardware
 
 Hardware components that we use almost every year are deeply integrated into mep3:
 - wheel control (differential drive)
