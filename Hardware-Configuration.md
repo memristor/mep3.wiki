@@ -16,3 +16,19 @@ Otherwise, there is a high risk they will not be compatible.
 Controllers utilize primitives from hardware interfaces to implement a control behavior like differential drive or joint position control.
 Physical and simulated robots load the same controllers, from the same configuration files.
 The controller configurations are placed in [`mep3_hardware/resource`](https://github.com/memristor/mep3/tree/main/mep3_hardware/resource) and files are named as `[robot]_controllers.yaml`.
+
+## Adding Support for New Hardware
+
+Hardware components that we use almost every year are deeply integrated into mep3:
+- wheel control (differential drive)
+- Dynamixel motors,
+- vacuum pumps,
+- LCD,
+- a cinch, and
+- LiDAR.
+
+In the case of new hardware components (used only one year), it is recommended to use the `socketcan_bridge` node.
+The ROS node creates topics for receiving and sending CAN messages.
+There is also a corresponding BT action `<CanbusSend message="0x32;0x34" can_id="0x12345" />` that you can use from strategies.
+
+If necessary, one can implement a ROS 2 node in Python or C++ to interact with the hardware.
