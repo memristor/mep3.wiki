@@ -11,7 +11,7 @@
 ## Getting the `can0` Interface
 
 At the boot, the CAN bus interface is not active.
-The `driver_launch.py` will make sure the CAN interface is up (see [here](https://github.com/memristor/mep3/blob/f903e789915752b8b116f419a0b5a1c1427fa9e6/mep3_driver/launch/driver_launch.py#L15-L27)).
+The `hardware_launch.py` will make sure the CAN interface is up (see [here](https://github.com/memristor/mep3/blob/f903e789915752b8b116f419a0b5a1c1427fa9e6/mep3_driver/launch/driver_launch.py#L15-L27)).
 
 To get the interface manually you can run:
 ```bash
