@@ -33,11 +33,12 @@ Note that you have to start the rest of the ROS stack without the strategy execu
 ```
 ros2 launch mep3_bringup robot_launch.py bt:=false ...
 ```
-##Mount strategies directory to local machine
+## Mount strategies directory to local machine
 This allows you to access the strategy folder located on the robot from your computer. In the location where you want to mount the directory, execute this commands:
 ```
 mkdir mbig or mkdir msmall
-sshfs  ubuntu@<robot IP adress>:/home/ubuntu/ros2_ws/src/mep3/mep3_behavior/strategies/ ~/<directory name previously created>/
+
+sshfs  ubuntu@<robot IP adress>:/home/ubuntu/ros2_ws/src/mep3/mep3_behavior/strategies/ ~/<the name of the previously created directory>/
 ```
 
 ## Linux
