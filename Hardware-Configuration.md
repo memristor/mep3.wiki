@@ -1,5 +1,7 @@
 mep3 heavily relies on [ros2_control](https://control.ros.org/master/index.html) as a hardware abstraction framework.
-Therefore, the most hardware configuration is placed in `.urdf` and `.yaml` files.
+Therefore, most hardware configurations are placed in `.urdf` and `.yaml` files.
+
+You can also check [this](https://masum919.github.io/ros2_control_explained/) post to better understand how ros2_control works.
 
 ## Hardware Interface
 
@@ -9,7 +11,7 @@ The files are named as `[robot]_description.urdf`.
 - The simulated hardware interfaces are placed in [`mep3_simulation/resource`](https://github.com/memristor/mep3/tree/main/mep3_simulation/resource) and have the same naming convention.
 
 > Important: It is necessary to have the same hardware primitives described for both, physical and simulated robots.
-Otherwise, there is a high risk they will not be compatible.
+Otherwise, they will likely not be compatible.
 
 ## Controllers
 
