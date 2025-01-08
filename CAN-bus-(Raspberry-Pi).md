@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> This configuration is only relevant for the Raspberry Pi shield.
+
 ## Kernel Module Configuration
 
 1. Append the following configuration at the end of the `/boot/firmware/config.txt` file:
